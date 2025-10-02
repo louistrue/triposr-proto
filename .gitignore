@@ -1,0 +1,7 @@
+/.venv
+/.venv311
+/output
+/output_detailed
+/output_fast
+/output_gpu
+/output_gpu_fast
